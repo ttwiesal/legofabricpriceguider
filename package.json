@@ -17,7 +17,7 @@
     "cheerio": "^1.2.0",
     "fast-csv": "^6.2.3",
     "form-data": "^4.0.7",
-    "inquirer": "^15.0.0"
+    "inquirer": "^16.0.1"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
